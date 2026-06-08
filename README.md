@@ -9,3 +9,6 @@ Day 1 (19/05/2026): Successfully initialized this repository and configured a ne
 
 will continue
 
+Finiished
+
+
